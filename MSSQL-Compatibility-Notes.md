@@ -14,7 +14,6 @@ Some plugins (notably `tool_muprog` and `tool_mulib`) use SQL-reserved keywords 
 
 - **Unknown DDL library error**  
 - **Field must contain full specs. Rename skipped**
-- **Table does not exist: mdl_tool_muprog_program**
 
 ### Root Cause
 
@@ -51,8 +50,4 @@ Using Visual Studio or Git CLI, clone the plugin repos into the correct paths:
 | `tool_muprog` | `admin/tool/muprog/` |
 | `tool_mulib`  | `admin/tool/mulib/` |
 
-```bash
-cd your/moodle/admin/tool
-git clone https://github.com/your-org/moodle-tool_muprog.git muprog
-git clone https://github.com/your-org/moodle-tool_mulib.git mulib
 
