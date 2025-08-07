@@ -41,14 +41,5 @@ Some plugins (notably `tool_muprog` and `tool_mulib`) use SQL-reserved keywords 
 
 ## ⚙️ Files changed
 
-### 1. Clone Plugin Repositories into Moodle Directory
-
-Using Visual Studio or Git CLI, clone the plugin repos into the correct paths:
-
-| Plugin | Target Path |
-|--------|-------------|
-| `tool_muprog` | `admin/tool/muprog/` |
-| `tool_mulib`  | `admin/tool/mulib/` |
-
 <img width="199" height="229" alt="image" src="https://github.com/user-attachments/assets/1057a828-adf9-4276-9408-68de2b7a2c57" />
 
